@@ -38,7 +38,7 @@
     "Headline": "#47 47th Temporary Reroute near 47th/Paulina",
     "ShortDescription": "#47 47th buses are temporarily rerouted in both directions, due to a street blockage near 47th/Paulina.",
     "FullDescription": {
-      "#cdata-section": "<p><strong>#47 47th buses are temporarily rerouted in both directions, due to a street blockage near 47th/Paulina.</strong></p>\r\n\r\n<p><strong>Westbound </strong>buses will operate via: 47th, Ashland, 51st, Damen, 47th and over regular route.</p>\r\n\r\n<p><strong>Eastbound </strong>buses will operate via: 47th, Western, 43rd, Ashland, 47th and over regular route.</p>\r\n\r\n<p>Allow extra travel time.</p>\r\n"
+      "#cdata-section": "<p><strong>#47 47th buses are temporarily rerouted in both directions, due to a street blockage near 47th/Paulina.</strong></p>\r\n\r\n<p><strong>Westbound </strong>buses will operate via: 47th, Ashland, 51st, Damen, 47th and over regular route.</p>\r\n\r\n<p><strong>Eastbound </strong>buses will operate via: 47th, Damen, 51st, Ashland, 47th and over regular route.</p>\r\n\r\n<p>Allow extra travel time.</p>\r\n"
     },
     "SeverityScore": "55",
     "SeverityColor": "B45F04",
@@ -65,6 +65,40 @@
       }
     },
     "ttim": "0",
-    "GUID": "0d2b2832-cbd2-49b5-ae52-c34ce493d595"
+    "GUID": "20447d3f-153e-453f-a858-625275f7d079"
+  },
+  {
+    "AlertId": "118851",
+    "Headline": "#51 51st Temporary Eastbound Reroute near 51st/Ashland",
+    "ShortDescription": "Eastbound 51 51st buses are temporarily rerouted via 51st, Wood, 55th, Ashland and 51st: due to, street blockage near 51st/Ashland.",
+    "FullDescription": {
+      "#cdata-section": "<p>Eastbound #51 51st buses are temporarily rerouted via 51st, Wood, 55th, Ashland and 51st: due to, street blockage near 51st/Ashland.</p>\r\n\r\n<p>Westbound buses are not affected.</p>\r\n\r\n<p>Allow extra travel time.</p>\r\n"
+    },
+    "SeverityScore": "55",
+    "SeverityColor": "B45F04",
+    "SeverityCSS": "minor",
+    "Impact": "Minor Delays / Reroute",
+    "EventStart": "2026-12-02T07:20:00",
+    "EventEnd": null,
+    "TBD": "1",
+    "MajorAlert": "0",
+    "AlertURL": {
+      "#cdata-section": "http://www.transitchicago.com/travel_information/alert_detail.aspx?AlertId=118851"
+    },
+    "ImpactedService": {
+      "Service": {
+        "ServiceType": "B",
+        "ServiceTypeDescription": "Bus Route",
+        "ServiceName": "51st",
+        "ServiceId": "51",
+        "ServiceBackColor": "565a5c",
+        "ServiceTextColor": "ffffff",
+        "ServiceURL": {
+          "#cdata-section": "http://www.transitchicago.com/bus/51/"
+        }
+      }
+    },
+    "ttim": "0",
+    "GUID": "cfaf59f8-b38c-41ee-9f44-c5a850aadca8"
   }
 ]
