@@ -1,73 +1,5 @@
 [
   {
-    "AlertId": "118829",
-    "Headline": "#44 Wallace/Racine buses Temporary Reroute at Wallace/28th",
-    "ShortDescription": "#44 Wallace/Racine buses are temporarily rerouted in both directions via Wallace, 31st, Halsted, Archer & into terminal, due to construction near Wallace/28th.",
-    "FullDescription": {
-      "#cdata-section": "<p>#44 Wallace/Racine buses are temporarily rerouted in both directions via Wallace, 31st, Halsted, Archer and into the bus terminal, due to construction near Wallace/28th.</p>\r\n\r\n<p>Allow extra travel time.</p>\r\n"
-    },
-    "SeverityScore": "55",
-    "SeverityColor": "B45F04",
-    "SeverityCSS": "minor",
-    "Impact": "Minor Delays / Reroute",
-    "EventStart": "2026-11-30T09:16:00",
-    "EventEnd": null,
-    "TBD": "1",
-    "MajorAlert": "0",
-    "AlertURL": {
-      "#cdata-section": "http://www.transitchicago.com/travel_information/alert_detail.aspx?AlertId=118829"
-    },
-    "ImpactedService": {
-      "Service": {
-        "ServiceType": "B",
-        "ServiceTypeDescription": "Bus Route",
-        "ServiceName": "Wallace/Racine",
-        "ServiceId": "44",
-        "ServiceBackColor": "565a5c",
-        "ServiceTextColor": "ffffff",
-        "ServiceURL": {
-          "#cdata-section": "http://www.transitchicago.com/bus/44/"
-        }
-      }
-    },
-    "ttim": "0",
-    "GUID": "1f3febcc-9c5c-4ef1-9460-7ae36399ca7c"
-  },
-  {
-    "AlertId": "118849",
-    "Headline": "#47 47th Temporary Reroute near 47th/Paulina",
-    "ShortDescription": "#47 47th buses are temporarily rerouted in both directions, due to a street blockage near 47th/Paulina.",
-    "FullDescription": {
-      "#cdata-section": "<p><strong>#47 47th buses are temporarily rerouted in both directions, due to a street blockage near 47th/Paulina.</strong></p>\r\n\r\n<p><strong>Westbound </strong>buses will operate via: 47th, Ashland, 51st, Damen, 47th and over regular route.</p>\r\n\r\n<p><strong>Eastbound </strong>buses will operate via: 47th, Damen, 51st, Ashland, 47th and over regular route.</p>\r\n\r\n<p>Allow extra travel time.</p>\r\n"
-    },
-    "SeverityScore": "55",
-    "SeverityColor": "B45F04",
-    "SeverityCSS": "minor",
-    "Impact": "Minor Delays / Reroute",
-    "EventStart": "2026-12-01T19:07:00",
-    "EventEnd": null,
-    "TBD": "1",
-    "MajorAlert": "0",
-    "AlertURL": {
-      "#cdata-section": "http://www.transitchicago.com/travel_information/alert_detail.aspx?AlertId=118849"
-    },
-    "ImpactedService": {
-      "Service": {
-        "ServiceType": "B",
-        "ServiceTypeDescription": "Bus Route",
-        "ServiceName": "47th",
-        "ServiceId": "47",
-        "ServiceBackColor": "414145",
-        "ServiceTextColor": "ffffff",
-        "ServiceURL": {
-          "#cdata-section": "http://www.transitchicago.com/bus/47/"
-        }
-      }
-    },
-    "ttim": "0",
-    "GUID": "20447d3f-153e-453f-a858-625275f7d079"
-  },
-  {
     "AlertId": "118851",
     "Headline": "#51 51st Temporary Eastbound Reroute near 51st/Ashland",
     "ShortDescription": "Eastbound 51 51st buses are temporarily rerouted via 51st, Wood, 55th, Ashland and 51st: due to, street blockage near 51st/Ashland.",
@@ -100,5 +32,39 @@
     },
     "ttim": "0",
     "GUID": "cfaf59f8-b38c-41ee-9f44-c5a850aadca8"
+  },
+  {
+    "AlertId": "118878",
+    "Headline": "#115 Pullman/115th buses Temporary Reroute at 115th/Perry",
+    "ShortDescription": "#115 Pullman/115th buses are temporarily rerouted in both directions, due to a street blockage near 115th/Perry.",
+    "FullDescription": {
+      "#cdata-section": "<p>#115 Pullman/115th buses are temporarily rerouted in both directions via 115th, State, 111th, Wentworth, 115th and over the normal route, due to a street blockage near 115th/Perry.</p>\r\n\r\n<p>Allow extra travel time.</p>\r\n"
+    },
+    "SeverityScore": "55",
+    "SeverityColor": "B45F04",
+    "SeverityCSS": "minor",
+    "Impact": "Minor Delays / Reroute",
+    "EventStart": "2026-12-03T14:27:00",
+    "EventEnd": null,
+    "TBD": "1",
+    "MajorAlert": "0",
+    "AlertURL": {
+      "#cdata-section": "http://www.transitchicago.com/travel_information/alert_detail.aspx?AlertId=118878"
+    },
+    "ImpactedService": {
+      "Service": {
+        "ServiceType": "B",
+        "ServiceTypeDescription": "Bus Route",
+        "ServiceName": "Pullman/115th",
+        "ServiceId": "115",
+        "ServiceBackColor": "565a5c",
+        "ServiceTextColor": "ffffff",
+        "ServiceURL": {
+          "#cdata-section": "http://www.transitchicago.com/bus/115/"
+        }
+      }
+    },
+    "ttim": "0",
+    "GUID": "bad7f28d-e9ec-4c93-85bd-a61c7b2176b5"
   }
 ]
