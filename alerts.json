@@ -1,70 +1,36 @@
 [
   {
-    "AlertId": "118851",
-    "Headline": "#51 51st Temporary Eastbound Reroute near 51st/Ashland",
-    "ShortDescription": "Eastbound 51 51st buses are temporarily rerouted via 51st, Wood, 55th, Ashland and 51st: due to, street blockage near 51st/Ashland.",
+    "AlertId": "118915",
+    "Headline": "63rd-bound Green Line Service Delayed at Indiana",
+    "ShortDescription": "63rd-bound Green Line trains are standing at Indiana due to a sick customer. Crews working to restore service.",
     "FullDescription": {
-      "#cdata-section": "<p>Eastbound #51 51st buses are temporarily rerouted via 51st, Wood, 55th, Ashland and 51st: due to, street blockage near 51st/Ashland.</p>\r\n\r\n<p>Westbound buses are not affected.</p>\r\n\r\n<p>Allow extra travel time.</p>\r\n"
+      "#cdata-section": "<p>63rd-bound Green&nbsp;Line trains are standing at Indiana due to a sick customer.</p>\r\n\r\n<p>At this time, also consider other service alternatives that may serve your trip, such as nearby bus routes, or using buses to other rail lines.</p>\r\n\r\n<p>Personnel are working to restore service. Allow extra travel time.</p>\r\n"
     },
-    "SeverityScore": "55",
+    "SeverityScore": "40",
     "SeverityColor": "B45F04",
     "SeverityCSS": "minor",
-    "Impact": "Minor Delays / Reroute",
-    "EventStart": "2026-12-02T07:20:00",
+    "Impact": "Minor Delays",
+    "EventStart": "2026-12-05T14:46:00",
     "EventEnd": null,
     "TBD": "1",
     "MajorAlert": "0",
     "AlertURL": {
-      "#cdata-section": "http://www.transitchicago.com/travel_information/alert_detail.aspx?AlertId=118851"
+      "#cdata-section": "http://www.transitchicago.com/travel_information/alert_detail.aspx?AlertId=118915"
     },
     "ImpactedService": {
       "Service": {
-        "ServiceType": "B",
-        "ServiceTypeDescription": "Bus Route",
-        "ServiceName": "51st",
-        "ServiceId": "51",
-        "ServiceBackColor": "565a5c",
-        "ServiceTextColor": "ffffff",
+        "ServiceType": "R",
+        "ServiceTypeDescription": "Train Route",
+        "ServiceName": "Green Line",
+        "ServiceId": "G",
+        "ServiceBackColor": "009b3a",
+        "ServiceTextColor": "FFFFFF",
         "ServiceURL": {
-          "#cdata-section": "http://www.transitchicago.com/bus/51/"
+          "#cdata-section": "http://www.transitchicago.com/greenline/"
         }
       }
     },
     "ttim": "0",
-    "GUID": "cfaf59f8-b38c-41ee-9f44-c5a850aadca8"
-  },
-  {
-    "AlertId": "118906",
-    "Headline": "#60 Blue Island/26th Temporary Reroute at 26th/Sacramento",
-    "ShortDescription": "60 Blue Island/26th buses are temporarily rerouted in both directions due to a street blockage near 26th/Sacramento.",
-    "FullDescription": {
-      "#cdata-section": "<p>#60 Blue Island/26th buses are temporarily rerouted in both directions via 26th, Sacramento, 31st, California, 26th and over regular route, due to a street blockage near 26th/Sacramento.</p>\r\n\r\n<p>Allow extra travel time.</p>\r\n"
-    },
-    "SeverityScore": "55",
-    "SeverityColor": "B45F04",
-    "SeverityCSS": "minor",
-    "Impact": "Minor Delays / Reroute",
-    "EventStart": "2026-12-05T00:31:00",
-    "EventEnd": null,
-    "TBD": "1",
-    "MajorAlert": "0",
-    "AlertURL": {
-      "#cdata-section": "http://www.transitchicago.com/travel_information/alert_detail.aspx?AlertId=118906"
-    },
-    "ImpactedService": {
-      "Service": {
-        "ServiceType": "B",
-        "ServiceTypeDescription": "Bus Route",
-        "ServiceName": "Blue Island/26th",
-        "ServiceId": "60",
-        "ServiceBackColor": "414145",
-        "ServiceTextColor": "ffffff",
-        "ServiceURL": {
-          "#cdata-section": "http://www.transitchicago.com/bus/60/"
-        }
-      }
-    },
-    "ttim": "0",
-    "GUID": "cc97e311-c270-46b7-8ca2-2e9d5de39bcf"
+    "GUID": "a0ffd440-d44e-4b62-a2b1-0f3844c3b406"
   }
 ]
