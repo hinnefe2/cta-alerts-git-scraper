@@ -34,61 +34,37 @@
     "GUID": "cfaf59f8-b38c-41ee-9f44-c5a850aadca8"
   },
   {
-    "AlertId": "118903",
-    "Headline": "#3 King Drive, #66 Chicago and #157 Streeterville/Taylor Temporary Reroute near Superior/Fairbanks",
-    "ShortDescription": "3 King Drive, 66 Chicago and 157 Streeterville/Taylor buses are temporarily rerouted in both directions, due to street blockage near Superior/Fairbanks.",
+    "AlertId": "118906",
+    "Headline": "#60 Blue Island/26th Temporary Reroute at 26th/Sacramento",
+    "ShortDescription": "60 Blue Island/26th buses are temporarily rerouted in both directions due to a street blockage near 26th/Sacramento.",
     "FullDescription": {
-      "#cdata-section": "<p><strong>#3 King Drive, #66 Chicago and #157 Streeterville/Taylor buses are temporarily rerouted in both directions, due to street blockage near Superior/Fairbanks.</strong></p>\r\n\r\n<p><u><strong>#3 King Drive buses:</strong></u><br />\r\n<strong>Northbound </strong>buses will operate via Michigan, Ohio, Fairbanks, Ontario, and into terminal</p>\r\n\r\n<p><strong>Southbound</strong> buses will operate via Fairbanks, Ontario, Michigan, and over normal route.<br />\r\n<br />\r\n<strong><u>#66 Chicago buses:</u></strong><br />\r\n<strong>Eastbound </strong>buses will operate via Chicago, Michigan, Ohio, Fairbanks, and over normal route.</p>\r\n\r\n<p><strong>Westbound</strong> buses will operate via Grand, Fairbanks, Ontario, Michigan, Chicago and over normal route.<br />\r\n<br />\r\n<u><span style=\"font-weight: bolder;\">#157 Streeterville/Taylor buses</span></u> are temporarily rerouted in <span style=\"font-weight: bolder;\">both directions</span> via Michigan, Chicago, Mies van der Rohe and over the normal route.</p>\r\n\r\n<p>Allow extra travel time.</p>\r\n"
+      "#cdata-section": "<p>#60 Blue Island/26th buses are temporarily rerouted in both directions via 26th, Sacramento, 31st, California, 26th and over regular route, due to a street blockage near 26th/Sacramento.</p>\r\n\r\n<p>Allow extra travel time.</p>\r\n"
     },
     "SeverityScore": "55",
     "SeverityColor": "B45F04",
     "SeverityCSS": "minor",
     "Impact": "Minor Delays / Reroute",
-    "EventStart": "2026-12-04T20:41:00",
+    "EventStart": "2026-12-05T00:31:00",
     "EventEnd": null,
     "TBD": "1",
     "MajorAlert": "0",
     "AlertURL": {
-      "#cdata-section": "http://www.transitchicago.com/travel_information/alert_detail.aspx?AlertId=118903"
+      "#cdata-section": "http://www.transitchicago.com/travel_information/alert_detail.aspx?AlertId=118906"
     },
     "ImpactedService": {
-      "Service": [
-        {
-          "ServiceType": "B",
-          "ServiceTypeDescription": "Bus Route",
-          "ServiceName": "King Drive",
-          "ServiceId": "3",
-          "ServiceBackColor": "565a5c",
-          "ServiceTextColor": "ffffff",
-          "ServiceURL": {
-            "#cdata-section": "http://www.transitchicago.com/bus/3/"
-          }
-        },
-        {
-          "ServiceType": "B",
-          "ServiceTypeDescription": "Bus Route",
-          "ServiceName": "Chicago",
-          "ServiceId": "66",
-          "ServiceBackColor": "414145",
-          "ServiceTextColor": "ffffff",
-          "ServiceURL": {
-            "#cdata-section": "http://www.transitchicago.com/bus/66/"
-          }
-        },
-        {
-          "ServiceType": "B",
-          "ServiceTypeDescription": "Bus Route",
-          "ServiceName": "Streeterville/Taylor",
-          "ServiceId": "157",
-          "ServiceBackColor": "565a5c",
-          "ServiceTextColor": "ffffff",
-          "ServiceURL": {
-            "#cdata-section": "http://www.transitchicago.com/bus/157/"
-          }
+      "Service": {
+        "ServiceType": "B",
+        "ServiceTypeDescription": "Bus Route",
+        "ServiceName": "Blue Island/26th",
+        "ServiceId": "60",
+        "ServiceBackColor": "414145",
+        "ServiceTextColor": "ffffff",
+        "ServiceURL": {
+          "#cdata-section": "http://www.transitchicago.com/bus/60/"
         }
-      ]
+      }
     },
     "ttim": "0",
-    "GUID": "47b099dd-792a-4b7f-b914-f5abd7457d88"
+    "GUID": "cc97e311-c270-46b7-8ca2-2e9d5de39bcf"
   }
 ]
