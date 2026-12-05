@@ -34,71 +34,61 @@
     "GUID": "cfaf59f8-b38c-41ee-9f44-c5a850aadca8"
   },
   {
-    "AlertId": "118896",
-    "Headline": "#77 Temporary Reroute at Belmont/Halsted",
-    "ShortDescription": "77 Belmont buses are temporarily rerouted in both directions, due to a street blockage near Belmont/Halsted.",
+    "AlertId": "118903",
+    "Headline": "#3 King Drive, #66 Chicago and #157 Streeterville/Taylor Temporary Reroute near Superior/Fairbanks",
+    "ShortDescription": "3 King Drive, 66 Chicago and 157 Streeterville/Taylor buses are temporarily rerouted in both directions, due to street blockage near Superior/Fairbanks.",
     "FullDescription": {
-      "#cdata-section": "<p>#77 Belmont buses are temporarily rerouted in both directions via Belmont, Broadway, Addison, Halsted, and Belmont over regular route, due to a street blockage near Belmont/Halsted.</p>\r\n\r\n<p>Allow extra travel time.</p>\r\n"
+      "#cdata-section": "<p><strong>#3 King Drive, #66 Chicago and #157 Streeterville/Taylor buses are temporarily rerouted in both directions, due to street blockage near Superior/Fairbanks.</strong></p>\r\n\r\n<p><u><strong>#3 King Drive buses:</strong></u><br />\r\n<strong>Northbound </strong>buses will operate via Michigan, Ohio, Fairbanks, Ontario, and into terminal</p>\r\n\r\n<p><strong>Southbound</strong> buses will operate via Fairbanks, Ontario, Michigan, and over normal route.<br />\r\n<br />\r\n<strong><u>#66 Chicago buses:</u></strong><br />\r\n<strong>Eastbound </strong>buses will operate via Chicago, Michigan, Ohio, Fairbanks, and over normal route.</p>\r\n\r\n<p><strong>Westbound</strong> buses will operate via Grand, Fairbanks, Ontario, Michigan, Chicago and over normal route.<br />\r\n<br />\r\n<u><span style=\"font-weight: bolder;\">#157 Streeterville/Taylor buses</span></u> are temporarily rerouted in <span style=\"font-weight: bolder;\">both directions</span> via Michigan, Chicago, Mies van der Rohe and over the normal route.</p>\r\n\r\n<p>Allow extra travel time.</p>\r\n"
     },
     "SeverityScore": "55",
     "SeverityColor": "B45F04",
     "SeverityCSS": "minor",
     "Impact": "Minor Delays / Reroute",
-    "EventStart": "2026-12-04T12:28:00",
+    "EventStart": "2026-12-04T20:41:00",
     "EventEnd": null,
     "TBD": "1",
     "MajorAlert": "0",
     "AlertURL": {
-      "#cdata-section": "http://www.transitchicago.com/travel_information/alert_detail.aspx?AlertId=118896"
+      "#cdata-section": "http://www.transitchicago.com/travel_information/alert_detail.aspx?AlertId=118903"
     },
     "ImpactedService": {
-      "Service": {
-        "ServiceType": "B",
-        "ServiceTypeDescription": "Bus Route",
-        "ServiceName": "Belmont",
-        "ServiceId": "77",
-        "ServiceBackColor": "414145",
-        "ServiceTextColor": "ffffff",
-        "ServiceURL": {
-          "#cdata-section": "http://www.transitchicago.com/bus/77/"
+      "Service": [
+        {
+          "ServiceType": "B",
+          "ServiceTypeDescription": "Bus Route",
+          "ServiceName": "King Drive",
+          "ServiceId": "3",
+          "ServiceBackColor": "565a5c",
+          "ServiceTextColor": "ffffff",
+          "ServiceURL": {
+            "#cdata-section": "http://www.transitchicago.com/bus/3/"
+          }
+        },
+        {
+          "ServiceType": "B",
+          "ServiceTypeDescription": "Bus Route",
+          "ServiceName": "Chicago",
+          "ServiceId": "66",
+          "ServiceBackColor": "414145",
+          "ServiceTextColor": "ffffff",
+          "ServiceURL": {
+            "#cdata-section": "http://www.transitchicago.com/bus/66/"
+          }
+        },
+        {
+          "ServiceType": "B",
+          "ServiceTypeDescription": "Bus Route",
+          "ServiceName": "Streeterville/Taylor",
+          "ServiceId": "157",
+          "ServiceBackColor": "565a5c",
+          "ServiceTextColor": "ffffff",
+          "ServiceURL": {
+            "#cdata-section": "http://www.transitchicago.com/bus/157/"
+          }
         }
-      }
+      ]
     },
     "ttim": "0",
-    "GUID": "b2aa7bd2-1eee-45d6-9b31-54593b37aa62"
-  },
-  {
-    "AlertId": "118897",
-    "Headline": "#156 Temporary Reroute at Belmont/Halsted",
-    "ShortDescription": "#156 LaSalle buses are temporarily rerouted in both directions, due to street blockage at Belmont/Halsted.",
-    "FullDescription": {
-      "#cdata-section": "<p>#156 LaSalle buses are temporarily rerouted in both directions via Sheridan, Addison, and Halsted into the Terminal over the regular route, due to street blockage at Belmont/Halsted.</p>\r\n\r\n<p>Allow extra travel time.</p>\r\n"
-    },
-    "SeverityScore": "55",
-    "SeverityColor": "B45F04",
-    "SeverityCSS": "minor",
-    "Impact": "Minor Delays / Reroute",
-    "EventStart": "2026-12-04T13:05:00",
-    "EventEnd": null,
-    "TBD": "1",
-    "MajorAlert": "0",
-    "AlertURL": {
-      "#cdata-section": "http://www.transitchicago.com/travel_information/alert_detail.aspx?AlertId=118897"
-    },
-    "ImpactedService": {
-      "Service": {
-        "ServiceType": "B",
-        "ServiceTypeDescription": "Bus Route",
-        "ServiceName": "LaSalle",
-        "ServiceId": "156",
-        "ServiceBackColor": "565a5c",
-        "ServiceTextColor": "ffffff",
-        "ServiceURL": {
-          "#cdata-section": "http://www.transitchicago.com/bus/156/"
-        }
-      }
-    },
-    "ttim": "0",
-    "GUID": "3dfbe392-f415-4b60-8335-6746a8315dc7"
+    "GUID": "47b099dd-792a-4b7f-b914-f5abd7457d88"
   }
 ]
