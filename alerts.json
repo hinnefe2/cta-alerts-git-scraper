@@ -1,1 +1,94 @@
-[]
+[
+  {
+    "AlertId": "118937",
+    "Headline": "#2 Hyde Park Express & #6 Jackson Park Express buses Temporary Reroute at State/Balbo",
+    "ShortDescription": "#2 Hyde Park Express, #6 Jackson Park Express, & SB #10 Museum of Science and Industry buses are temporarily rerouted due to a street blockage near State/Balbo.",
+    "FullDescription": {
+      "#cdata-section": "<p>The #2 Hyde Park Express, #6 Jackson Park Express, and Southbound #10 Museum of Science and Industry buses are temporarily rerouted via State, Balbo, Michigan, Harrison, and State and over the regular route, due to a street blockage near State/Balbo.</p>\r\n\r\n<p>Allow extra travel time.</p>\r\n"
+    },
+    "SeverityScore": "55",
+    "SeverityColor": "B45F04",
+    "SeverityCSS": "minor",
+    "Impact": "Minor Delays / Reroute",
+    "EventStart": "2026-12-07T06:12:00",
+    "EventEnd": null,
+    "TBD": "1",
+    "MajorAlert": "0",
+    "AlertURL": {
+      "#cdata-section": "http://www.transitchicago.com/travel_information/alert_detail.aspx?AlertId=118937"
+    },
+    "ImpactedService": {
+      "Service": [
+        {
+          "ServiceType": "B",
+          "ServiceTypeDescription": "Bus Route",
+          "ServiceName": "Hyde Park Express",
+          "ServiceId": "2",
+          "ServiceBackColor": "ffffff",
+          "ServiceTextColor": "b71234",
+          "ServiceURL": {
+            "#cdata-section": "http://www.transitchicago.com/bus/2/"
+          }
+        },
+        {
+          "ServiceType": "B",
+          "ServiceTypeDescription": "Bus Route",
+          "ServiceName": "Jackson Park Express",
+          "ServiceId": "6",
+          "ServiceBackColor": "b71234",
+          "ServiceTextColor": "ffffff",
+          "ServiceURL": {
+            "#cdata-section": "http://www.transitchicago.com/bus/6/"
+          }
+        },
+        {
+          "ServiceType": "B",
+          "ServiceTypeDescription": "Bus Route",
+          "ServiceName": "Obama Presidential Center/Museum of Science & Industry Express",
+          "ServiceId": "10",
+          "ServiceBackColor": "b71234",
+          "ServiceTextColor": "ffffff",
+          "ServiceURL": {
+            "#cdata-section": "http://www.transitchicago.com/bus/10/"
+          }
+        }
+      ]
+    },
+    "ttim": "0",
+    "GUID": "3eb57f1a-d176-4995-a976-cc1a6c7af2e7"
+  },
+  {
+    "AlertId": "118943",
+    "Headline": "#91 Austin buses Temporary Reroute at Austin/Diversey",
+    "ShortDescription": "#91 Austin buses are temporarily rerouted in both directions, due to construction near Austin/Diversey.",
+    "FullDescription": {
+      "#cdata-section": "<p>The #91 Austin buses are temporarily rerouted in both directions via Austin, Diversey, Narragansett, Belmont, Austin and over the normal route, due to construction near Austin/Diversey.</p>\r\n\r\n<p>Allow extra travel time.</p>\r\n"
+    },
+    "SeverityScore": "55",
+    "SeverityColor": "B45F04",
+    "SeverityCSS": "minor",
+    "Impact": "Minor Delays / Reroute",
+    "EventStart": "2026-12-07T12:27:00",
+    "EventEnd": null,
+    "TBD": "1",
+    "MajorAlert": "0",
+    "AlertURL": {
+      "#cdata-section": "http://www.transitchicago.com/travel_information/alert_detail.aspx?AlertId=118943"
+    },
+    "ImpactedService": {
+      "Service": {
+        "ServiceType": "B",
+        "ServiceTypeDescription": "Bus Route",
+        "ServiceName": "Austin",
+        "ServiceId": "91",
+        "ServiceBackColor": "565a5c",
+        "ServiceTextColor": "ffffff",
+        "ServiceURL": {
+          "#cdata-section": "http://www.transitchicago.com/bus/91/"
+        }
+      }
+    },
+    "ttim": "0",
+    "GUID": "c324e1ef-a1ab-4cb8-b008-9f1e5d47d302"
+  }
+]
