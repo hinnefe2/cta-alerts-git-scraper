@@ -180,37 +180,50 @@
     "GUID": "d4ddf1bf-28c8-4727-b1aa-434d3225c40e"
   },
   {
-    "AlertId": "119131",
-    "Headline": "Blue Line Delays",
-    "ShortDescription": "Blue Line trains are running with major delays and congestion following earlier police activity at Chicago. Service is resuming.",
+    "AlertId": "119133",
+    "Headline": "#79 79th and #169 69th/UPS Express Temporary Reroute at 79th/St. Louis",
+    "ShortDescription": "#79 79th and #169 69th/UPS Express buses are temporarily rerouted  in both directions, due to street blockage near 79th/St. Louis.",
     "FullDescription": {
-      "#cdata-section": "<p>Blue Line trains are running with major delays and congestion following earlier police activity at Chicago.</p>\r\n\r\n<p>Some trains and platforms may be busier than usual as crews work to restore normal service.<br />\r\n<br />\r\nTrains are moving and normal service is being restored.<br />\r\n<br />\r\nAllow extra travel time.</p>\r\n"
+      "#cdata-section": "<p><strong>#79 79th and #169 69th/UPS Express buses are temporarily rerouted in both directions via 79th, Columbus, 83rd, Lawndale, and 79th then resume their regular route, due to street blockage near 79th/St. Louis.</strong></p>\r\n\r\n<p><strong>Allow extra travel time.</strong></p>\r\n"
     },
-    "SeverityScore": "80",
-    "SeverityColor": "c00c00",
-    "SeverityCSS": "major",
-    "Impact": "Major Delays",
-    "EventStart": "2026-12-16T16:49:00",
+    "SeverityScore": "55",
+    "SeverityColor": "B45F04",
+    "SeverityCSS": "minor",
+    "Impact": "Minor Delays / Reroute",
+    "EventStart": "2026-12-16T21:02:00",
     "EventEnd": null,
     "TBD": "1",
     "MajorAlert": "0",
     "AlertURL": {
-      "#cdata-section": "http://www.transitchicago.com/travel_information/alert_detail.aspx?AlertId=119131"
+      "#cdata-section": "http://www.transitchicago.com/travel_information/alert_detail.aspx?AlertId=119133"
     },
     "ImpactedService": {
-      "Service": {
-        "ServiceType": "R",
-        "ServiceTypeDescription": "Train Route",
-        "ServiceName": "Blue Line",
-        "ServiceId": "Blue",
-        "ServiceBackColor": "00a1de",
-        "ServiceTextColor": "FFFFFF",
-        "ServiceURL": {
-          "#cdata-section": "http://www.transitchicago.com/blueline/"
+      "Service": [
+        {
+          "ServiceType": "B",
+          "ServiceTypeDescription": "Bus Route",
+          "ServiceName": "79th",
+          "ServiceId": "79",
+          "ServiceBackColor": "212121",
+          "ServiceTextColor": "ffffff",
+          "ServiceURL": {
+            "#cdata-section": "http://www.transitchicago.com/bus/79/"
+          }
+        },
+        {
+          "ServiceType": "B",
+          "ServiceTypeDescription": "Bus Route",
+          "ServiceName": "69th/UPS Express",
+          "ServiceId": "169",
+          "ServiceBackColor": "ffffff",
+          "ServiceTextColor": "b71234",
+          "ServiceURL": {
+            "#cdata-section": "http://www.transitchicago.com/bus/169/"
+          }
         }
-      }
+      ]
     },
     "ttim": "0",
-    "GUID": "d4f4b134-bb24-4b95-a1db-e34f7e2d1951"
+    "GUID": "aaa87005-4634-4ae9-be20-729fb860085c"
   }
 ]
