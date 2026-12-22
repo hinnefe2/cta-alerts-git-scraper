@@ -34,40 +34,6 @@
     "GUID": "0e7b16be-d016-454c-bc1b-a021ac867974"
   },
   {
-    "AlertId": "119193",
-    "Headline": "#63 63rd Temporary Eastbound Reroute near 63rd/Claremont",
-    "ShortDescription": "Eastbound 63 63rd buses are temporarily rerouted via 63rd, Western, 59th, Damen and 63rd: due to, street blockage near 63rd/Claremont.",
-    "FullDescription": {
-      "#cdata-section": "<p>Eastbound #63 63rd buses are temporarily rerouted via 63rd, Western, 59th, Damen and 63rd: due to, street blockage near 63rd/Claremont.</p>\r\n\r\n<p>Westbound buses are not affected.</p>\r\n\r\n<p>Allow extra travel time.</p>\r\n"
-    },
-    "SeverityScore": "55",
-    "SeverityColor": "B45F04",
-    "SeverityCSS": "minor",
-    "Impact": "Minor Delays / Reroute",
-    "EventStart": "2026-12-22T06:22:00",
-    "EventEnd": null,
-    "TBD": "1",
-    "MajorAlert": "0",
-    "AlertURL": {
-      "#cdata-section": "http://www.transitchicago.com/travel_information/alert_detail.aspx?AlertId=119193"
-    },
-    "ImpactedService": {
-      "Service": {
-        "ServiceType": "B",
-        "ServiceTypeDescription": "Bus Route",
-        "ServiceName": "63rd",
-        "ServiceId": "63",
-        "ServiceBackColor": "212121",
-        "ServiceTextColor": "ffffff",
-        "ServiceURL": {
-          "#cdata-section": "http://www.transitchicago.com/bus/63/"
-        }
-      }
-    },
-    "ttim": "0",
-    "GUID": "c6f27750-7600-4d04-9e86-91238b9ddc97"
-  },
-  {
     "AlertId": "119195",
     "Headline": "#59 59th/61st Temporary Westbound Reroute near 59th/Oakley",
     "ShortDescription": "Westbound 59 59th/61st buses are temporarily rerouted via 59th, Damen, 63rd, Western, 59th and over regular route, due to construction near 59th/Oakley.",
@@ -100,40 +66,6 @@
     },
     "ttim": "0",
     "GUID": "feff3ab6-9d7c-4b8d-9d9a-772dfeff7bec"
-  },
-  {
-    "AlertId": "119197",
-    "Headline": "#79 79th Temporary Reroute at 79th/Central Park",
-    "ShortDescription": "79 79th  buses are temporarily rerouted via 79th, Lawndale, Columbus and 79th: due to, street blockage near 79th/Central Park.",
-    "FullDescription": {
-      "#cdata-section": "<p>#79 79th&nbsp; buses are temporarily rerouted via 79th, Lawndale, Columbus and 79th: due to, street blockage near 79th/Central Park.</p>\r\n\r\n<p>Allow extra travel time.</p>\r\n"
-    },
-    "SeverityScore": "55",
-    "SeverityColor": "B45F04",
-    "SeverityCSS": "minor",
-    "Impact": "Minor Delays / Reroute",
-    "EventStart": "2026-12-22T10:37:00",
-    "EventEnd": null,
-    "TBD": "1",
-    "MajorAlert": "0",
-    "AlertURL": {
-      "#cdata-section": "http://www.transitchicago.com/travel_information/alert_detail.aspx?AlertId=119197"
-    },
-    "ImpactedService": {
-      "Service": {
-        "ServiceType": "B",
-        "ServiceTypeDescription": "Bus Route",
-        "ServiceName": "79th",
-        "ServiceId": "79",
-        "ServiceBackColor": "212121",
-        "ServiceTextColor": "ffffff",
-        "ServiceURL": {
-          "#cdata-section": "http://www.transitchicago.com/bus/79/"
-        }
-      }
-    },
-    "ttim": "0",
-    "GUID": "1663d3b5-a88d-4e14-a74d-e1ee03069507"
   },
   {
     "AlertId": "119198",
@@ -202,5 +134,73 @@
     },
     "ttim": "0",
     "GUID": "1f08cb9d-2d28-45ea-936b-0fa3e3b7a5cb"
+  },
+  {
+    "AlertId": "119203",
+    "Headline": "#34 South Michigan buses Temporary Reroute near 131st/Langley",
+    "ShortDescription": "The #34 South Michigan buses are temporarily rerouted in both directions due to police activity near 131st/Langley.  ",
+    "FullDescription": {
+      "#cdata-section": "<p>The #34 South Michigan buses are temporarily rerouted in both directions due to police activity near 131st/Langley.&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</p>\r\n\r\n<p>Southbound buses are rerouted via Langley, 131st, Ellis, 130th, Eberhart and over the regular route.&nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</p>\r\n\r\n<p>Northbound buses are rerouted via 130th, Ellis, 131st and over the regular route.&nbsp; &nbsp;</p>\r\n\r\n<p>Allow extra travel time.</p>\r\n"
+    },
+    "SeverityScore": "55",
+    "SeverityColor": "B45F04",
+    "SeverityCSS": "minor",
+    "Impact": "Minor Delays / Reroute",
+    "EventStart": "2026-12-22T15:18:00",
+    "EventEnd": null,
+    "TBD": "1",
+    "MajorAlert": "0",
+    "AlertURL": {
+      "#cdata-section": "http://www.transitchicago.com/travel_information/alert_detail.aspx?AlertId=119203"
+    },
+    "ImpactedService": {
+      "Service": {
+        "ServiceType": "B",
+        "ServiceTypeDescription": "Bus Route",
+        "ServiceName": "South Michigan",
+        "ServiceId": "34",
+        "ServiceBackColor": "212121",
+        "ServiceTextColor": "ffffff",
+        "ServiceURL": {
+          "#cdata-section": "http://www.transitchicago.com/bus/34/"
+        }
+      }
+    },
+    "ttim": "0",
+    "GUID": "5b9e42bf-d713-4730-9222-c43c1702eda0"
+  },
+  {
+    "AlertId": "119204",
+    "Headline": "#91 Austin buses Temporary Northbound Reroute near Austin/Lake",
+    "ShortDescription": "NB #91 Austin buses are temporarily rerouted via Austin, Lake, Central, Chicago, Austin and over the regular route, due to a street blockage near Austin/Lake.",
+    "FullDescription": {
+      "#cdata-section": "<p>Northbound #91 Austin&nbsp; buses are temporarily rerouted via Austin, Lake, Central, Chicago, Austin and over the regular route, due to a street blockage near Austin/Lake.</p>\r\n\r\n<p>Southbound buses are not affected.</p>\r\n\r\n<p>Allow extra travel time.</p>\r\n"
+    },
+    "SeverityScore": "55",
+    "SeverityColor": "B45F04",
+    "SeverityCSS": "minor",
+    "Impact": "Minor Delays / Reroute",
+    "EventStart": "2026-12-22T16:52:00",
+    "EventEnd": null,
+    "TBD": "1",
+    "MajorAlert": "0",
+    "AlertURL": {
+      "#cdata-section": "http://www.transitchicago.com/travel_information/alert_detail.aspx?AlertId=119204"
+    },
+    "ImpactedService": {
+      "Service": {
+        "ServiceType": "B",
+        "ServiceTypeDescription": "Bus Route",
+        "ServiceName": "Austin",
+        "ServiceId": "91",
+        "ServiceBackColor": "565a5c",
+        "ServiceTextColor": "ffffff",
+        "ServiceURL": {
+          "#cdata-section": "http://www.transitchicago.com/bus/91/"
+        }
+      }
+    },
+    "ttim": "0",
+    "GUID": "38c59090-4347-42fc-bc30-c36d2cdba36c"
   }
 ]
