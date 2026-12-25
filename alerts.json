@@ -1,70 +1,49 @@
 [
   {
-    "AlertId": "119192",
-    "Headline": "#103 West 103rd Temporary Reroute at 103rd/Parnell",
-    "ShortDescription": "103 West 103rd buses are temporarily rerouted in both directions, due to street blockage near 103rd/Parnell.",
+    "AlertId": "119244",
+    "Headline": "Forest Park- bound Blue Line Service Delayed near Montrose",
+    "ShortDescription": "Forest Park- bound Blue Line trains are standing near Montrose due to a mechanical problem. Crews working to restore service.",
     "FullDescription": {
-      "#cdata-section": "<p>#103 West 103rd buses are temporarily rerouted in both directions via 103rd, Halsted, 107th, Wentworth, 103rd and over regular route, due to street blockage near 103rd/Parnell.</p>\r\n\r\n<p>Allow extra travel time.</p>\r\n"
+      "#cdata-section": "<p>Forest Park- bound Blue Line trains are standing near Montrose due to a mechanical problem.</p>\r\n\r\n<p><strong>Consider other service alternatives that may serve your trip, such as nearby bus routes or using buses to other rail lines.</strong></p>\r\n\r\n<p><strong>These may include:</strong></p>\r\n\r\n<p><strong>#78 Montrose</strong></p>\r\n\r\n<p>Personnel are working to restore service. Allow extra travel time.</p>\r\n"
     },
-    "SeverityScore": "55",
-    "SeverityColor": "B45F04",
-    "SeverityCSS": "minor",
-    "Impact": "Minor Delays / Reroute",
-    "EventStart": "2026-12-22T05:59:00",
+    "SeverityScore": "80",
+    "SeverityColor": "c00c00",
+    "SeverityCSS": "major",
+    "Impact": "Major Delays",
+    "EventStart": "2026-12-25T08:27:00",
     "EventEnd": null,
     "TBD": "1",
     "MajorAlert": "0",
     "AlertURL": {
-      "#cdata-section": "http://www.transitchicago.com/travel_information/alert_detail.aspx?AlertId=119192"
+      "#cdata-section": "http://www.transitchicago.com/travel_information/alert_detail.aspx?AlertId=119244"
     },
     "ImpactedService": {
-      "Service": {
-        "ServiceType": "B",
-        "ServiceTypeDescription": "Bus Route",
-        "ServiceName": "West 103rd",
-        "ServiceId": "103",
-        "ServiceBackColor": "565a5c",
-        "ServiceTextColor": "ffffff",
-        "ServiceURL": {
-          "#cdata-section": "http://www.transitchicago.com/bus/103/"
+      "Service": [
+        {
+          "ServiceType": "T",
+          "ServiceTypeDescription": "Train Station",
+          "ServiceName": "Montrose",
+          "ServiceId": "41330",
+          "ServiceBackColor": "00a1de",
+          "ServiceTextColor": "FFFFFF",
+          "ServiceURL": {
+            "#cdata-section": "http://www.transitchicago.com/travel_information/station.aspx?StopId=102"
+          }
+        },
+        {
+          "ServiceType": "R",
+          "ServiceTypeDescription": "Train Route",
+          "ServiceName": "Blue Line",
+          "ServiceId": "Blue",
+          "ServiceBackColor": "00a1de",
+          "ServiceTextColor": "FFFFFF",
+          "ServiceURL": {
+            "#cdata-section": "http://www.transitchicago.com/blueline/"
+          }
         }
-      }
+      ]
     },
     "ttim": "0",
-    "GUID": "0e7b16be-d016-454c-bc1b-a021ac867974"
-  },
-  {
-    "AlertId": "119195",
-    "Headline": "#59 59th/61st Temporary Westbound Reroute near 59th/Oakley",
-    "ShortDescription": "Westbound 59 59th/61st buses are temporarily rerouted via 59th, Damen, 63rd, Western, 59th and over regular route, due to construction near 59th/Oakley.",
-    "FullDescription": {
-      "#cdata-section": "<p>Westbound #59 59th/61st buses are temporarily rerouted via 59th, Damen, 63rd, Western, 59th and over regular route, due to construction near 59th/Oakley.</p>\r\n\r\n<p>Eastbound buses are not affected.</p>\r\n\r\n<p>Allow extra travel time.</p>\r\n"
-    },
-    "SeverityScore": "55",
-    "SeverityColor": "B45F04",
-    "SeverityCSS": "minor",
-    "Impact": "Minor Delays / Reroute",
-    "EventStart": "2026-12-22T07:57:00",
-    "EventEnd": null,
-    "TBD": "1",
-    "MajorAlert": "0",
-    "AlertURL": {
-      "#cdata-section": "http://www.transitchicago.com/travel_information/alert_detail.aspx?AlertId=119195"
-    },
-    "ImpactedService": {
-      "Service": {
-        "ServiceType": "B",
-        "ServiceTypeDescription": "Bus Route",
-        "ServiceName": "59th/61st",
-        "ServiceId": "59",
-        "ServiceBackColor": "565a5c",
-        "ServiceTextColor": "ffffff",
-        "ServiceURL": {
-          "#cdata-section": "http://www.transitchicago.com/bus/59/"
-        }
-      }
-    },
-    "ttim": "0",
-    "GUID": "feff3ab6-9d7c-4b8d-9d9a-772dfeff7bec"
+    "GUID": "2e8b5288-0566-4dff-80e0-20046496c11c"
   }
 ]
