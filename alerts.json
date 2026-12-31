@@ -1,116 +1,49 @@
 [
   {
-    "AlertId": "119269",
-    "Headline": "#84 Peterson buses Temporary Westbound Reroute near Bryn Mawr/Sheridan",
-    "ShortDescription": "WB #84 Peterson buses are temp rerouted via Bryn Mawr, Sheridan, Foster, Broadway, Ridge and over the normal route, due to construction near Bryn Mawr/Sheridan.",
+    "AlertId": "119300",
+    "Headline": "#2 Hyde Park Express and #157 Streeterville/Taylor Temporary Southbound Reroute near Ontario/St.Clair",
+    "ShortDescription": "Southbound #2 Hyde Park Express and #157 Streeterville/Taylor buses are temporarily rerouted due to street blockage near Ontario/St.Clair.",
     "FullDescription": {
-      "#cdata-section": "<p>Westbound #84 Peterson buses are temporarily rerouted via Bryn Mawr, Sheridan, Foster, Broadway, Ridge and over the normal route, due to construction near Bryn Mawr/Sheridan.</p>\r\n\r\n<p>Eastbound buses are not affected.</p>\r\n\r\n<p>Allow extra travel time.</p>\r\n"
+      "#cdata-section": "<p>Southbound #2 Hyde Park Express buses are temporarily rerouted via Grand, State, Ohio, Michigan and over regular route due to, street blockage near Ontario/St.Clair.</p>\r\n\r\n<p>Southbound d#157 Streeterville/Taylor buses are temporarily rerouted via Fairbanks, Grand, State, Ohio, Michigan and over regular route due to, street blockage near Ontario/St.Clair.</p>\r\n\r\n<p>Northbound buses are not affected.</p>\r\n\r\n<p>Allow extra travel time.</p>\r\n"
     },
     "SeverityScore": "55",
     "SeverityColor": "B45F04",
     "SeverityCSS": "minor",
     "Impact": "Minor Delays / Reroute",
-    "EventStart": "2026-12-28T11:07:00",
-    "EventEnd": "2026-12-31T11:07:00",
-    "TBD": "0",
-    "MajorAlert": "0",
-    "AlertURL": {
-      "#cdata-section": "http://www.transitchicago.com/travel_information/alert_detail.aspx?AlertId=119269"
-    },
-    "ImpactedService": {
-      "Service": {
-        "ServiceType": "B",
-        "ServiceTypeDescription": "Bus Route",
-        "ServiceName": "Peterson",
-        "ServiceId": "84",
-        "ServiceBackColor": "565a5c",
-        "ServiceTextColor": "ffffff",
-        "ServiceURL": {
-          "#cdata-section": "http://www.transitchicago.com/bus/84/"
-        }
-      }
-    },
-    "ttim": "0",
-    "GUID": "e51f3a31-f163-4392-84db-d49e30ddb7cc"
-  },
-  {
-    "AlertId": "119298",
-    "Headline": "#151, #146, #147, #3 & #26th Temporary Reroute near Michigan/Ohio",
-    "ShortDescription": "#151, #146, #147, #3 & #26th buses are temporarily rerouted near Michigan/Ohio, due to an accident.",
-    "FullDescription": {
-      "#cdata-section": "<p><span style=\"font-weight: bolder;\">#151 Sheridan, #146 Inner Drive/Michigan Express, &amp; #147 Outer Drive Express&nbsp;buses are&nbsp;t</span><strong>emporarily rerouted in both directions near Michigan/Ohio, due to an accident.</strong></p>\r\n\r\n<p><strong>Southbound</strong> buses will operate via Michigan, Chicago, State,&nbsp;Ohio, and Michigan then resume their normal route.</p>\r\n\r\n<p><strong>Northbound</strong> buses will operate via Michigan, Ohio, Fairbanks and Chicago, and Michigan then resume their normal route.</p>\r\n\r\n<p><br />\r\n<strong>#3 King Drive buses are temporarily rerouted in both directions near Michigan/Ohio, due to an accident.</strong></p>\r\n\r\n<p><strong>Southbound </strong>buses will operate via Chicago, State, and Ohio then resume their normal route.</p>\r\n\r\n<p><strong>Northbound</strong> buses will operate via Michigan, Chicago, and Fairbanks then resume their normal route.</p>\r\n\r\n<p>&nbsp;</p>\r\n\r\n<p><strong>Northbound #26 South Shore Express buses are temporarily rerouted in&nbsp; near Michigan/Ohio, due to an accident.</strong></p>\r\n\r\n<p><strong>Northbound</strong> buses will operate via Michigan, Ohio, and Fairbanks then resume their normal route.</p>\r\n\r\n<p><strong>Southbound </strong>buses are not affected.</p>\r\n"
-    },
-    "SeverityScore": "55",
-    "SeverityColor": "B45F04",
-    "SeverityCSS": "minor",
-    "Impact": "Minor Delays / Reroute",
-    "EventStart": "2026-12-31T05:13:00",
+    "EventStart": "2026-12-31T08:58:00",
     "EventEnd": null,
     "TBD": "1",
     "MajorAlert": "0",
     "AlertURL": {
-      "#cdata-section": "http://www.transitchicago.com/travel_information/alert_detail.aspx?AlertId=119298"
+      "#cdata-section": "http://www.transitchicago.com/travel_information/alert_detail.aspx?AlertId=119300"
     },
     "ImpactedService": {
       "Service": [
         {
           "ServiceType": "B",
           "ServiceTypeDescription": "Bus Route",
-          "ServiceName": "King Drive",
-          "ServiceId": "3",
-          "ServiceBackColor": "565a5c",
-          "ServiceTextColor": "ffffff",
-          "ServiceURL": {
-            "#cdata-section": "http://www.transitchicago.com/bus/3/"
-          }
-        },
-        {
-          "ServiceType": "B",
-          "ServiceTypeDescription": "Bus Route",
-          "ServiceName": "South Shore Express",
-          "ServiceId": "26",
+          "ServiceName": "Hyde Park Express",
+          "ServiceId": "2",
           "ServiceBackColor": "ffffff",
           "ServiceTextColor": "b71234",
           "ServiceURL": {
-            "#cdata-section": "http://www.transitchicago.com/bus/26/"
+            "#cdata-section": "http://www.transitchicago.com/bus/2/"
           }
         },
         {
           "ServiceType": "B",
           "ServiceTypeDescription": "Bus Route",
-          "ServiceName": "Inner Lake Shore/Michigan Express",
-          "ServiceId": "146",
-          "ServiceBackColor": "b71234",
-          "ServiceTextColor": "ffffff",
-          "ServiceURL": {
-            "#cdata-section": "http://www.transitchicago.com/bus/146/"
-          }
-        },
-        {
-          "ServiceType": "B",
-          "ServiceTypeDescription": "Bus Route",
-          "ServiceName": "Outer DuSable Lake Shore Express",
-          "ServiceId": "147",
-          "ServiceBackColor": "b71234",
-          "ServiceTextColor": "ffffff",
-          "ServiceURL": {
-            "#cdata-section": "http://www.transitchicago.com/bus/147/"
-          }
-        },
-        {
-          "ServiceType": "B",
-          "ServiceTypeDescription": "Bus Route",
-          "ServiceName": "Sheridan",
-          "ServiceId": "151",
+          "ServiceName": "Streeterville/Taylor",
+          "ServiceId": "157",
           "ServiceBackColor": "565a5c",
           "ServiceTextColor": "ffffff",
           "ServiceURL": {
-            "#cdata-section": "http://www.transitchicago.com/bus/151/"
+            "#cdata-section": "http://www.transitchicago.com/bus/157/"
           }
         }
       ]
     },
     "ttim": "0",
-    "GUID": "414a4982-e235-448e-a5d0-d409e53a01a6"
+    "GUID": "6df87c2d-c31a-44dd-ba8f-1fb714f3eea9"
   }
 ]
