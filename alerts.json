@@ -32,5 +32,52 @@
     },
     "ttim": "0",
     "GUID": "e51f3a31-f163-4392-84db-d49e30ddb7cc"
+  },
+  {
+    "AlertId": "119295",
+    "Headline": "#34 South Michigan and #119 Michigan/119th Temporary Reroute near Michigan/117th",
+    "ShortDescription": "#34 South Michigan and #119 Michigan/119th buses are temporarily rerouted in both directions due to street blockage near Michigan/117th.",
+    "FullDescription": {
+      "#cdata-section": "<p><strong>#34 South Michigan and #119 Michigan/119th buses are temporarily rerouted in both directions due to street blockage near Michigan/117th.</strong></p>\r\n\r\n<p><strong>#34 South Michigan </strong>buses will operate via Michigan, 115th, State, then resume their normal route on 119th.</p>\r\n\r\n<p><strong>#119 Michigan/119th</strong> buses will operate via Michigan, 115th, State, 119th,&nbsp;then resume their normal route on Michigan.</p>\r\n\r\n<p>Allow extra travel time.</p>\r\n"
+    },
+    "SeverityScore": "55",
+    "SeverityColor": "B45F04",
+    "SeverityCSS": "minor",
+    "Impact": "Minor Delays / Reroute",
+    "EventStart": "2026-12-30T20:09:00",
+    "EventEnd": null,
+    "TBD": "1",
+    "MajorAlert": "0",
+    "AlertURL": {
+      "#cdata-section": "http://www.transitchicago.com/travel_information/alert_detail.aspx?AlertId=119295"
+    },
+    "ImpactedService": {
+      "Service": [
+        {
+          "ServiceType": "B",
+          "ServiceTypeDescription": "Bus Route",
+          "ServiceName": "South Michigan",
+          "ServiceId": "34",
+          "ServiceBackColor": "212121",
+          "ServiceTextColor": "ffffff",
+          "ServiceURL": {
+            "#cdata-section": "http://www.transitchicago.com/bus/34/"
+          }
+        },
+        {
+          "ServiceType": "B",
+          "ServiceTypeDescription": "Bus Route",
+          "ServiceName": "Michigan/119th",
+          "ServiceId": "119",
+          "ServiceBackColor": "565a5c",
+          "ServiceTextColor": "ffffff",
+          "ServiceURL": {
+            "#cdata-section": "http://www.transitchicago.com/bus/119/"
+          }
+        }
+      ]
+    },
+    "ttim": "0",
+    "GUID": "3fedd84f-f824-4fd9-8c50-aed30da5827d"
   }
 ]
