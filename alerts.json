@@ -34,50 +34,83 @@
     "GUID": "e51f3a31-f163-4392-84db-d49e30ddb7cc"
   },
   {
-    "AlertId": "119295",
-    "Headline": "#34 South Michigan and #119 Michigan/119th Temporary Reroute near Michigan/117th",
-    "ShortDescription": "#34 South Michigan and #119 Michigan/119th buses are temporarily rerouted in both directions due to street blockage near Michigan/117th.",
+    "AlertId": "119298",
+    "Headline": "#151, #146, #147, #3 & #26th Temporary Reroute near Michigan/Ohio",
+    "ShortDescription": "#151, #146, #147, #3 & #26th buses are temporarily rerouted near Michigan/Ohio, due to an accident.",
     "FullDescription": {
-      "#cdata-section": "<p><strong>#34 South Michigan and #119 Michigan/119th buses are temporarily rerouted in both directions due to street blockage near Michigan/117th.</strong></p>\r\n\r\n<p><strong>#34 South Michigan </strong>buses will operate via Michigan, 115th, State, then resume their normal route on 119th.</p>\r\n\r\n<p><strong>#119 Michigan/119th</strong> buses will operate via Michigan, 115th, State, 119th,&nbsp;then resume their normal route on Michigan.</p>\r\n\r\n<p>Allow extra travel time.</p>\r\n"
+      "#cdata-section": "<p><span style=\"font-weight: bolder;\">#151 Sheridan, #146 Inner Drive/Michigan Express, &amp; #147 Outer Drive Express&nbsp;buses are&nbsp;t</span><strong>emporarily rerouted in both directions near Michigan/Ohio, due to an accident.</strong></p>\r\n\r\n<p><strong>Southbound</strong> buses will operate via Michigan, Chicago, State,&nbsp;Ohio, and Michigan then resume their normal route.</p>\r\n\r\n<p><strong>Northbound</strong> buses will operate via Michigan, Ohio, Fairbanks and Chicago, and Michigan then resume their normal route.</p>\r\n\r\n<p><br />\r\n<strong>#3 King Drive buses are temporarily rerouted in both directions near Michigan/Ohio, due to an accident.</strong></p>\r\n\r\n<p><strong>Southbound </strong>buses will operate via Chicago, State, and Ohio then resume their normal route.</p>\r\n\r\n<p><strong>Northbound</strong> buses will operate via Michigan, Chicago, and Fairbanks then resume their normal route.</p>\r\n\r\n<p>&nbsp;</p>\r\n\r\n<p><strong>Northbound #26 South Shore Express buses are temporarily rerouted in&nbsp; near Michigan/Ohio, due to an accident.</strong></p>\r\n\r\n<p><strong>Northbound</strong> buses will operate via Michigan, Ohio, and Fairbanks then resume their normal route.</p>\r\n\r\n<p><strong>Southbound </strong>buses are not affected.</p>\r\n"
     },
     "SeverityScore": "55",
     "SeverityColor": "B45F04",
     "SeverityCSS": "minor",
     "Impact": "Minor Delays / Reroute",
-    "EventStart": "2026-12-30T20:09:00",
+    "EventStart": "2026-12-31T05:13:00",
     "EventEnd": null,
     "TBD": "1",
     "MajorAlert": "0",
     "AlertURL": {
-      "#cdata-section": "http://www.transitchicago.com/travel_information/alert_detail.aspx?AlertId=119295"
+      "#cdata-section": "http://www.transitchicago.com/travel_information/alert_detail.aspx?AlertId=119298"
     },
     "ImpactedService": {
       "Service": [
         {
           "ServiceType": "B",
           "ServiceTypeDescription": "Bus Route",
-          "ServiceName": "South Michigan",
-          "ServiceId": "34",
-          "ServiceBackColor": "212121",
+          "ServiceName": "King Drive",
+          "ServiceId": "3",
+          "ServiceBackColor": "565a5c",
           "ServiceTextColor": "ffffff",
           "ServiceURL": {
-            "#cdata-section": "http://www.transitchicago.com/bus/34/"
+            "#cdata-section": "http://www.transitchicago.com/bus/3/"
           }
         },
         {
           "ServiceType": "B",
           "ServiceTypeDescription": "Bus Route",
-          "ServiceName": "Michigan/119th",
-          "ServiceId": "119",
+          "ServiceName": "South Shore Express",
+          "ServiceId": "26",
+          "ServiceBackColor": "ffffff",
+          "ServiceTextColor": "b71234",
+          "ServiceURL": {
+            "#cdata-section": "http://www.transitchicago.com/bus/26/"
+          }
+        },
+        {
+          "ServiceType": "B",
+          "ServiceTypeDescription": "Bus Route",
+          "ServiceName": "Inner Lake Shore/Michigan Express",
+          "ServiceId": "146",
+          "ServiceBackColor": "b71234",
+          "ServiceTextColor": "ffffff",
+          "ServiceURL": {
+            "#cdata-section": "http://www.transitchicago.com/bus/146/"
+          }
+        },
+        {
+          "ServiceType": "B",
+          "ServiceTypeDescription": "Bus Route",
+          "ServiceName": "Outer DuSable Lake Shore Express",
+          "ServiceId": "147",
+          "ServiceBackColor": "b71234",
+          "ServiceTextColor": "ffffff",
+          "ServiceURL": {
+            "#cdata-section": "http://www.transitchicago.com/bus/147/"
+          }
+        },
+        {
+          "ServiceType": "B",
+          "ServiceTypeDescription": "Bus Route",
+          "ServiceName": "Sheridan",
+          "ServiceId": "151",
           "ServiceBackColor": "565a5c",
           "ServiceTextColor": "ffffff",
           "ServiceURL": {
-            "#cdata-section": "http://www.transitchicago.com/bus/119/"
+            "#cdata-section": "http://www.transitchicago.com/bus/151/"
           }
         }
       ]
     },
     "ttim": "0",
-    "GUID": "3fedd84f-f824-4fd9-8c50-aed30da5827d"
+    "GUID": "414a4982-e235-448e-a5d0-d409e53a01a6"
   }
 ]
