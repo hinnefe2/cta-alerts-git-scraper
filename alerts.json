@@ -45,5 +45,73 @@
     },
     "ttim": "0",
     "GUID": "6df87c2d-c31a-44dd-ba8f-1fb714f3eea9"
+  },
+  {
+    "AlertId": "119301",
+    "Headline": "#157 Streeterville/Taylor Temporary Westbound Reroute near Clinton/Polk",
+    "ShortDescription": "Westbound 157 Streeterville/Taylor buses are temporarily rerouted due to street blockage near Clinton/Polk.",
+    "FullDescription": {
+      "#cdata-section": "<p>Westbound #157 Streeterville/Taylor buses are temporarily rerouted via Clinton, Harrison, Halsted, Taylor and over regular route due to street blockage near Clinton/Polk.</p>\r\n\r\n<p>Eastbound buses are not affected.</p>\r\n\r\n<p>Allow extra travel time.&nbsp;</p>\r\n"
+    },
+    "SeverityScore": "55",
+    "SeverityColor": "B45F04",
+    "SeverityCSS": "minor",
+    "Impact": "Minor Delays / Reroute",
+    "EventStart": "2026-12-31T13:19:00",
+    "EventEnd": null,
+    "TBD": "1",
+    "MajorAlert": "0",
+    "AlertURL": {
+      "#cdata-section": "http://www.transitchicago.com/travel_information/alert_detail.aspx?AlertId=119301"
+    },
+    "ImpactedService": {
+      "Service": {
+        "ServiceType": "B",
+        "ServiceTypeDescription": "Bus Route",
+        "ServiceName": "Streeterville/Taylor",
+        "ServiceId": "157",
+        "ServiceBackColor": "565a5c",
+        "ServiceTextColor": "ffffff",
+        "ServiceURL": {
+          "#cdata-section": "http://www.transitchicago.com/bus/157/"
+        }
+      }
+    },
+    "ttim": "0",
+    "GUID": "3cd87ff0-62df-4586-bcab-c3c6c966ea27"
+  },
+  {
+    "AlertId": "119303",
+    "Headline": "O'Hare-bound Blue Line Service Delayed near California",
+    "ShortDescription": "O'Hare-bound Blue Line trains are standing near California due to a mechanical problem.  Crews working to restore service.",
+    "FullDescription": {
+      "#cdata-section": "<p>O&#39;Hare-bound Blue Line trains are standing near California due to a mechanical problem.&nbsp;</p>\r\n\r\n<p>Consider other service alternatives that may serve your trip, such as nearby bus routes or using buses to other rail lines.</p>\r\n\r\n<p>Personnel are working to restore service. Allow extra travel time.</p>\r\n"
+    },
+    "SeverityScore": "40",
+    "SeverityColor": "B45F04",
+    "SeverityCSS": "minor",
+    "Impact": "Minor Delays",
+    "EventStart": "2026-12-31T18:02:00",
+    "EventEnd": null,
+    "TBD": "1",
+    "MajorAlert": "0",
+    "AlertURL": {
+      "#cdata-section": "http://www.transitchicago.com/travel_information/alert_detail.aspx?AlertId=119303"
+    },
+    "ImpactedService": {
+      "Service": {
+        "ServiceType": "R",
+        "ServiceTypeDescription": "Train Route",
+        "ServiceName": "Blue Line",
+        "ServiceId": "Blue",
+        "ServiceBackColor": "00a1de",
+        "ServiceTextColor": "FFFFFF",
+        "ServiceURL": {
+          "#cdata-section": "http://www.transitchicago.com/blueline/"
+        }
+      }
+    },
+    "ttim": "0",
+    "GUID": "a5974c5d-91b3-49b6-81c5-92f5447fcefb"
   }
 ]
